@@ -21,3 +21,8 @@ Run locally:
 npm install
 npm run dev
 ```
+
+## Health check
+
+`GET /healthz` returns `200 ok` (`text/plain`) without authentication or a database.
+It remains available when `DATABASE_URL` is unset for the deployment smoke check.
